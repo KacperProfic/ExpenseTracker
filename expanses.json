@@ -1,0 +1,14 @@
+[
+  {
+    "id": 2,
+    "date": "2025-11-20",
+    "description": "Pizza",
+    "amount": 20.0
+  },
+  {
+    "id": 3,
+    "date": "2025-11-20",
+    "description": "kawa i pizza",
+    "amount": 33.0
+  }
+]
